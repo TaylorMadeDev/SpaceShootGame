@@ -1,0 +1,84 @@
+# =========================
+# Processing
+# =========================
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Processing build folder (created when exporting)
+build/
+out/
+
+# Exported application folders
+application.windows*/
+application.macosx*/
+application.linux*/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# =========================
+# Java
+# =========================
+
+# Compiled bytecode
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# =========================
+# IDEs
+# =========================
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/
+dist/
+nbbuild/
+nbdist/
+
+# =========================
+# OS Files
+# =========================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Processing Library Cache
+# =========================
+
+# Ignore local libraries folder (optional — remove if you want to version it)
+libraries/
+
+# Processing sketch.properties
+sketch.properties
